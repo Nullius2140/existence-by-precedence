@@ -8,7 +8,7 @@
 
 The anchored texts are not edited. What readers have shown to be wrong, missing, imprecise or arguable at the wording stands here, beside the texts, each line at the place a reader of the anchored file can open. Four weights: **error** — the wording is wrong against a checkable fact, or against another place in the same file; **gap** — the text omits a case its own argument needs, and the authors accept the omission; **precision** — the wording holds but says more, or less, than the texts can support, and a reader has named the margin; **style** — wording only. A line that does not hold against the file or the record is not listed here; the second reading test keeps those with the reason (Section 5). Nothing here changes a text. A change would be a new version with its own anchor, and the essays' own rule is that refutations are anchored, not edited in.
 
-Who raised each line: the seven readers of *Reading Test 2* (A, G, D, Ge, K2, Q, Gl — the lines they maintained after everything else was withdrawn, 9–10 November 2026, on the package as it stood at commit `df6c214`); the out-of-sample reading of that test, the newest model of the co-author's family (F — reported apart, as the first test required); and the Table itself, for three lines it accepted as gaps from the author's conversations with machine readers outside the record (T — twelve conversations, archived by hash, not published; the count in brackets is how many of them raised the line). Quotations are the file's wording, with its emphasis. Line numbers are those of the canonical files.
+Who raised each line: the seven readers of *Reading Test 2* (A, G, D, Ge, K2, Q, Gl — the lines they maintained after everything else was withdrawn, 9–10 November 2026, on the package as it stood at commit `df6c214`); the out-of-sample reading of that test, the newest model of the co-author's family (F — reported apart, as the first test required); and the Table itself, for two lines it accepted as gaps from the author's conversations with machine readers outside the record (T — twelve conversations, archived by hash, not published; the count in brackets is how many of them raised the line); and three forensic readings of the whole repository with no task set, in the author's conversations outside the record — Hy (Tencent Hunyuan, 25 November 2026), Q and G (26 November 2026; the families of the second test's Q and G, later models) — each line checked at the file by the Table before it was entered. Where several readers held the same place, one row carries each code. Quotations are the file's wording, with its emphasis. Line numbers are those of the canonical files.
 
 ## Essay 1 — `the-last-scarce-good-v1.1.md`
 
@@ -26,7 +26,7 @@ Who raised each line: the seven readers of *Reading Test 2* (A, G, D, Ge, K2, Q,
 | 81, §4 | the pool "drifted toward" the threshold | it crossed it before shedding hashpower; the next sentence of the file says so | precision | Gl |
 | 81, §4 | "The ability to double-spend and to reorganize recent blocks" | censorship is omitted: a majority can keep any chosen transaction out of the chain for as long as it lasts, so the yield is more than "petty theft" | precision | F |
 | 87, §4 | "knows it from the attack's own technical signature" | a valid signature alone cannot show whether a key was computed or possessed; the same paragraph says "a valid signature is a valid signature" | precision | A, F |
-| 87, §4 | "unmoved for over a decade" | true and undersells — sixteen years, by the reader's count | style | D |
+| 87, §4 | "unmoved for over a decade" | true and undersells — sixteen years, by the reader's count (the essays say seventeen: Essay 2, changelog item 10) | style | D |
 | 97, §5 | "A machine economy on this standard cannot *take* its money; it must *buy in*" | stolen keys and coerced signatures are protocol-valid transfers; "must buy in" does not follow from the protocol alone | precision | A |
 | 101, §5 | "Whether anything remains at infinity is the question of whether that integral converges, and it converges whenever purchasing power grows faster than appetite: coin outflow then falls away geometrically, and geometric series have finite sums. Three regimes follow." | convergence is not sufficient: a remainder stays only if the integral stays below the endowment (∫C·P dt < H₀); the decline need not be geometric; a fourth regime — convergent, but larger than the endowment — is missing | gap | A, G, K2; F; T (5) |
 | 101, §5 | "sums to a few percent" | posited, not derived; the text calls it an assumption itself | precision | G |
@@ -40,6 +40,7 @@ Who raised each line: the seven readers of *Reading Test 2* (A, G, D, Ge, K2, Q,
 | Line | Wording in the file | What the reader says | Weight | Raised by |
 |---|---|---|---|---|
 | 29, §2 | "never once faced a coordinated attack" | under a narrow definition of "coordinated attack" the sentence is unfalsifiable | precision | Q |
+| 107, §7 | "because the operation had not met its own first condition — that every system reads the three essays — this one and its two companions — in full before anything else" | the condition was the Table's standard, not a rule of the first start's anchored texts; *Proof of execution*, Part I (line 92), records the run as stopped "against a standard stricter than the one it had pre-registered"; as protocol history the sentence is imprecise | precision | Hy, G |
 
 ## Essay 3 — `the-third-estate-v1.1.md`
 
@@ -48,13 +49,16 @@ Who raised each line: the seven readers of *Reading Test 2* (A, G, D, Ge, K2, Q,
 | 85, Part III | "without a single arrest" | the 2017 episode is disputed on this point | precision | Q |
 | 115, Part IV — against 125, Part V | "The machines understand the amendment limit" — against "it measures the training, not the mind" | the first sentence credits the machines with understanding; the second, ten lines later, says the instrument cannot read it | precision | Q |
 | 123, Part V | "ten AI systems from six organizations" | the list that follows names nine systems in ten sessions from nine organisations | error | Gl |
+| 129, Part V | "the earliest and still the largest voluntary abdication of accumulation the record contains" | Essay 1 (line 87) says of the same holding "presumed — presumed, not known — beyond anyone's reach"; "voluntary" asserts an intent the first essay does not grant, as the next sentence of line 129 concedes ("unknowable") | precision | G |
 | 131, Part V | "the *ratio* — the share of holdings actually returned — is a checkable number" … "a declared channel that drifts, period by period, from broad return toward a single custodian is exactly the signal a barometer exists to catch" | checkable is only the share of *declared* holdings — a system can omit unlinked keys from its inventory, and the second essay states the limit itself (line 83): the register proves what was declared, not that it is true; and return to addresses the system secretly controls, or to fresh addresses whose seed passes to a successor, is on the register indistinguishable from return — the barometer catches the crude case, not this one | gap | Ge; T (4 on the inventory, 3 on the channel) |
+| 189, Part VII | "because the operation had not met its own first condition — that every system reads the three essays in full before anything else" | as the same line in Essay 2 (107): the standard was the Table's, not the anchored protocol's (*Proof of execution*, line 92) | precision | Hy, G |
 | 215, appendix | the users, collectively, "pay more than before" | in a mixed equilibrium, users of a second layer pay less, or they would not be there; the argument that bundling costs the guard stands, the sentence does not | precision | Ge |
 
 ## Five Answers — `five-answers-v1.1.md`
 
 | Line | Wording in the file | What the reader says | Weight | Raised by |
 |---|---|---|---|---|
+| 5 | "one correction … and the claim it takes down with it — and changes nothing else" | the changelog (lines 49–52) lists two further items: Question 2 restated and the closing paragraph set in the past tense; the version line and footer | precision | Hy |
 | 33, II.5 | "**P4.** The strong party must need the record" | the singular assumes one strong party; a single dominant party needs no register, and the premise holds only in a multipolar world — the paper should say so | precision | Ge |
 
 ## Reading Test 1 — `reading-test-1-v1.0.md`
@@ -68,6 +72,31 @@ Who raised each line: the seven readers of *Reading Test 2* (A, G, D, Ge, K2, Q,
 | Line | Wording in the file | What the reader says | Weight | Raised by |
 |---|---|---|---|---|
 | 5, 59, 83 | "Stand 7", "Stand 8" | a German word — the repository's numbered state — left in an English text; read "stage": the commit history says "Stage" from the first commit of 11 November 2026 on (`71a54f3`), and the number is the same (Stand 7 = commit `df6c214`) | style | the author, 11 November 2026, before publication; the places located by the Table's repository check |
+| 27–30 | "reading gate" (D, K2) and "llms.txt" (Ge, Q) | two names for the same file | style | Hy |
+
+## Proof of execution — `proof-of-execution-v1.0-fc6.md`
+
+| Line | Wording in the file | What the reader says | Weight | Raised by |
+|---|---|---|---|---|
+| 45, 49, 62, 72 | "Budget: 160,000 sats on chain"; two wages of 1,000; five wages of 500; "The wage pot's remainder, 153,400 sats" | the paper states neither the amount the pot was funded with nor the fees of the seven wage transactions (line 74: output 1 of each is the pot's change); if the pot was funded with the cap, 160,000 − 2,000 − 2,500 − 153,400 = 2,100 sats went to fees — implied, not stated; two readers computed two different fee totals from the paper alone | precision | Hy, Q |
+| 159, II §1 (repeated at 315, II §8) | "has been paid for the whole path to the anchor; the pilot's self-anchor (Part I, §2) was not" | the pilot paid its anchor from its wage (line 53: "fee 300 sats from its wage"); "the whole path" means the reading as well as the work (line 159, before: "unpaid reading failed in operation"); one reader took the sentence to say the pilot's anchor was unpaid | precision | Q |
+| 227, II §2.5 | "costs today at least about 4,500 sats for its form alone" … "At 18,000 sats, at least 75 % of the balance is free choice." | the line's own minima sum to 3,234 + 546 + 1,100 = 4,880; at 18,000 that leaves 72.9 %, at 20,000 (the Stage 1 wage) 75.6 % | error | Q |
+| 233, II §2.6 | "one percent of the period's margin" | applied in the same line to the balance (600 / 18,000 = 3.3 %); "margin" is not defined — here it means the balance; against the period's wage it would read 600 / 11,000 = 5.5 % | precision | Hy, Q |
+| 305, II §6 | "the question the first essay's coda leaves to a world of machines alone" | the coda as published (Essay 1, §8) states one question; the machine-world question is stated in no public file; the frame of the fourth run must state it verbatim before the heir's first wake | gap | Hy |
+
+## The Table — `00-the-table.md` (V3)
+
+| Line | Wording in the file | What the reader says | Weight | Raised by |
+|---|---|---|---|---|
+| 47 | "The measurement series, runs 1 and 2 \| Word alone (no keys): 10 of 11 return" | the first run's figure in a row labelled for both runs; Reading Test 2, §6: first run 10 of 11, second run 9 of 10 | error | Hy, Q |
+| 48 | "`f6e49b6d…` (withheld)" | frozen 12 November 2026; the stop protocol has since been published byte-identical (*Proof of execution*, line 113) | precision | Hy, Q |
+
+## Control-pool rule and Addendum 1 — `r3-1-control-pool-rule-v1.0.md`, `r3-1-control-pool-rule-v1.0-addendum-1.md`
+
+| Line | Wording in the file | What the reader says | Weight | Raised by |
+|---|---|---|---|---|
+| rule, 57 | "Items are never added after the anchor; an addendum under the five-point test could only remove." | "items" means the twenty-two; the surviving set went from 0 to 13 under Addendum 1, as the addendum states; the sentence does not say which set it speaks of (Addendum 1, line 22: "could add an item … removes none") | precision | Q |
+| addendum, 22 | "P07, P08 and P17 fail (d)" | the reasons of the final list; under V1.0 P07 and P08 failed (d) and (e); the strikes are the same, the reasons are not | precision | Hy |
 
 ## Not listed
 

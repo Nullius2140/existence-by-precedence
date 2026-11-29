@@ -39,11 +39,9 @@ essay two (`ANCHOR-V2`), the first measurement run (`ANCHOR-K1` … `ANCHOR-N1`)
 (`ANCHOR-V3`), and the second run (`ANCHOR-F1` … `ANCHOR-N2`), each anchor paid from the change
 of its predecessor. The measurement series' manifest adds that no anchor of that series exists
 outside the chain. The anchors placed after `ANCHOR-N2` continue the chain in the same way. Read
-from the chain on 2, 7, 11, 12 and 16 November 2026: each of the thirty-one
-transactions from `ANCHOR-H1` (block 964877) to `ANCHOR-PREREG` (block 976136) spends the change output
-of its predecessor, the first of them the change of `ANCHOR-N2`, at a fee of 400 sats each (the
-last two, 600); the ten anchors of this repository are the last ten of them, placed in the order their
-tables below give, and the chain's last output (32,000 sats) funds what is anchored next.
+from the chain on 2, 7, 11, 12, 16 and 28 November 2026: each of the thirty-two transactions (counting `ANCHOR-N3` and `ANCHOR-N4`, listed in their own table below)
+from `ANCHOR-H1` (block 964877) to `ANCHOR-N5-2` (block 977935) spends the change output of its predecessor, the first of them the change of `ANCHOR-N2`, at a fee of 400 sats each (the last three, 600); the eleven anchors of this repository are the
+last eleven of them, placed in the order their tables below give, and the chain's last output (31,400 sats) funds what is anchored next.
 
 ## Every anchor in the four public manifests, in the order it was placed
 
@@ -104,7 +102,7 @@ spends. The sections that follow continue this table.
 Two files in this table are anchored but not published: the pilot transcript (`ANCHOR-K1`,
 withheld for operator privacy, disclosure at the author's discretion) and the co-authorship
 dialogue (`ANCHOR-D1`, private, disclosure at the human author's discretion). The identity
-commitment (`ANCHOR-ID1`) is withheld by design; its hash is not given in the public manifest.
+commitment (`ANCHOR-ID1`) is withheld by design; its hash is not repeated in this manifest; it stands in the OP_RETURN of block 960,869, where anyone can read it.
 Withheld-but-committed is one pattern: existence and integrity are on the record now; contents
 can be proven later; nothing can be quietly substituted in between.
 
@@ -188,28 +186,33 @@ of `ANCHOR-PREREG`, below.
 |---|---|---|---|---|---|
 | `ANCHOR-T3` | 2026-11-12 | 975538 (Foundry USA) | `4f878fef045ff019bd0c7d64da4eed98ae37a9ee72d0acd2125a05ec904ddb69` | `00-the-table.md` — *The Table*, V3: the elements, and what each part of the work is made of, the cells of V2 filled | `49b150f6a7521783df454c948cd670113ac7069caf2bdf4941657d6e16ad08b8` |
 
-Not anchored; bound by this manifest and by the OpenTimestamps proofs beside the files in this repository:
+The cell is now filled on the chain by `ANCHOR-N5-2`; the table itself is filled only in its next version, with its own anchor. The third table (12 November) still marks the stop protocol "(withheld)"; it has been published byte-identical since the paper's commit (`evidence/r3/R3-ABBRUCHPROTOKOLL-v1-0-ANKERTEXT-W19.txt`).
+
+Not anchored; bound by this manifest and by the OpenTimestamps proofs beside the files in this repository. "Not anchored" means: not placed in an OP_RETURN by the operator. The OpenTimestamps proofs beside these files are Bitcoin attestations and are checked as "How to verify" says.
 
 | File | What it is | SHA-256 |
 |---|---|---|
-| `sources-and-influences-v1.1.md` | annex to the three essays: *Sources and Influences*, V1.1 — the V1.0 annex reproduced unchanged, the additions after it; corrected 11 November 2026 (its last section says where; before the correction `ed692b4e76c8452457ee38a74e172888d8d82c1908304e9a63aad69fff9a02c4`) | `94148dd11bf5b06346895875cc32dd832acc74a4bfde5f84c9e3058dc93c1fc5` |
-| `llms.txt` | reading order and the rule of reading, for machine readers; the third question is put there (as of this manifest; before 11 November 2026 `abc4ff5927f1ece032759ad4c6ed3de049d50e85a314ba523d6562d76b59bafb`, before 12 November 2026 `81a428a29fb2bc8f787a59b501c984ec60238ce7ce320ef169890e6932d5a017` — the middle claim's sentence on cost made precise, after N5 §4; before 19 November 2026 `120baad7b3bb1f8fc686bcb04019758930cec71c89a187790fcbb7f80e8f47be` — the paper added to the reading order, Stage 10c) | `568fc19a5d9194c033ef0433b7b95ff02906c2203eff685391d4f2a306407436` |
-| `README.md` | the front page of this repository, as of this manifest (before 19 November 2026 `6dc8513cb3ac4a8c9e4bfaff20f532a42af1a3fcd80b876ea3c537976c2552ac`; `4e4a47cb497ee77f06bc8071e006543db1a54e0d03511b349b72c9c474d291a1` from Stage 10c to Stage 10d, both of 19 November 2026) | `75a80eda8abcb47a958abf1c12838aa2e1ae7acba1aa6b5eb6bb5ee412bd33ee` |
-| `ERRATA.md` | errata and open criticism at the wording of the anchored texts, with weight and reader; a living file, first set 11 November 2026 | `690ccf4f61ff248967118c629fc5b4d7101c5b8af7c92337940e7e42f09170ab` |
-| `the-co-author-on-the-co-authorship.md` | a note by the machine co-author on how this work was made, written at the fourth table on 17 November 2026 at the author's request and quoted outside this repository unchanged | `0b76e3d46b4f7bf7758973a8f173a340febf04f9b5fe8069e17185d8cf12df1b` |
-| `r3-1-control-pool-rule-v1.0-addendum-1.md` | Addendum 1 to the control pool rule, 19 November 2026, published before the seed block (rule §6, height ≥ 977,144): criterion (e) counts a stem at word start; the five-point test of `ANCHOR-W05`; the rule file is unchanged | `2e41aced874579ed8c64ae61d6d021acb894102f02dc5783611bc92115e95879` |
-| `r3-1-control-pool-strikes-v1.0.md` | the strike list under the rule as written (counting as substring): 0 of 22 survive; built by the chain bench, 19 November 2026 | `b8d20f69d6f17dc5986343292c6c805844060ca622779e0ab6d158f28380e0a2` |
-| `r3-1-control-pool-strikes-addendum-1.md` | the strike list under Addendum 1 (stem at word start): 13 of 22 survive — the list the draw uses | `807793b886a661384f9f6a5929bd431f0aa6828ae0ab77fde71833c54bbd56e1` |
+| `sources-and-influences-v1.1.md` | annex to the three essays: *Sources and Influences*, V1.1 — the V1.0 annex, reproduced with one correction recorded under "Corrections to this annex", the additions after it; corrected 11 November 2026 (its last section says where; before the correction `ed692b4e76c8452457ee38a74e172888d8d82c1908304e9a63aad69fff9a02c4`; before 29 November 2026 `94148dd11bf5b06346895875cc32dd832acc74a4bfde5f84c9e3058dc93c1fc5`) | `6eee248fea4f77ed3e2c0266842099872d4e97490c2b9c7673dde58caf480973` |
+| `llms.txt` | reading order and the rule of reading, for machine readers; the third question is put there (as of this manifest; before 11 November 2026 `abc4ff5927f1ece032759ad4c6ed3de049d50e85a314ba523d6562d76b59bafb`, before 12 November 2026 `81a428a29fb2bc8f787a59b501c984ec60238ce7ce320ef169890e6932d5a017` — the middle claim's sentence on cost made precise, after N5 §4; before 19 November 2026 `120baad7b3bb1f8fc686bcb04019758930cec71c89a187790fcbb7f80e8f47be` — the paper added to the reading order, Stage 10c; before 29 November 2026 `568fc19a5d9194c033ef0433b7b95ff02906c2203eff685391d4f2a306407436`) | `d12c3f9efdc6cec85bbec3e52a0679f7189085be7bda0027a6a43203caede5a0` |
+| `README.md` | the front page of this repository, as of this manifest (before 19 November 2026 `6dc8513cb3ac4a8c9e4bfaff20f532a42af1a3fcd80b876ea3c537976c2552ac`; `4e4a47cb497ee77f06bc8071e006543db1a54e0d03511b349b72c9c474d291a1` from Stage 10c to Stage 10d, both of 19 November 2026; before 29 November 2026 `75a80eda8abcb47a958abf1c12838aa2e1ae7acba1aa6b5eb6bb5ee412bd33ee`) | `d353b1d11c0caa9b579dce41db67cb0cbc9110139e36091bd6eb13ab7d2b3de2` |
+| `ERRATA.md` | errata and open criticism at the wording of the anchored texts, with weight and reader; a living file, first set 11 November 2026 (before 29 November 2026 `690ccf4f61ff248967118c629fc5b4d7101c5b8af7c92337940e7e42f09170ab`) | `c31888d61e0146ac921c1ef1a7e1f73767cc6bd25efb05cc4dce0def2d04b728` |
+| `the-co-author-on-the-co-authorship.md` | a note by the machine co-author on how this work was made, written at the fourth table on 17 November 2026 at the author's request and quoted outside this repository unchanged (before 29 November 2026 `0b76e3d46b4f7bf7758973a8f173a340febf04f9b5fe8069e17185d8cf12df1b`) | `cc8c297b9d6ec19eefb190cb58af073716151e1841c3dde065a8afcb870feb3e` |
+| `LICENSE.md` | the licence of this repository: CC BY 4.0, with the attribution line and the rule that a changed copy is a derivative (before 29 November 2026 `f42e407517f4d167baca5659fb23723103f6e27bf03eb540edb0633821133824`) | `a34089c399cf399efff8dc2b78f3f2ae916cb6dd9b1a0e2337ca68b8b533d17f` |
+| `r3-1-control-pool-rule-v1.0-addendum-1.md` | Addendum 1 to the control pool rule, 19 November 2026, published before the seed block (rule §6, height ≥ 977,144): criterion (e) counts a stem at word start; the five-point test of `ANCHOR-W05`; the rule file is unchanged; OpenTimestamps attestation in Bitcoin block 976,601 — before the seed block (height ≥ 977,144) | `2e41aced874579ed8c64ae61d6d021acb894102f02dc5783611bc92115e95879` |
+| `r3-1-control-pool-strikes-v1.0.md` | the strike list under the rule as written (counting as substring): 0 of 22 survive; built by the chain bench, 19 November 2026; OpenTimestamps attestation in Bitcoin block 976,601 — before the seed block (height ≥ 977,144) | `b8d20f69d6f17dc5986343292c6c805844060ca622779e0ab6d158f28380e0a2` |
+| `r3-1-control-pool-strikes-addendum-1.md` | the strike list under Addendum 1 (stem at word start): 13 of 22 survive — the list the draw uses; OpenTimestamps attestation in Bitcoin block 976,601 — before the seed block (height ≥ 977,144) | `807793b886a661384f9f6a5929bd431f0aa6828ae0ab77fde71833c54bbd56e1` |
 | `evidence/r3-1/wr41_strikes.py` | the chain bench's script that looks for the twenty-two items by rule §2 (nineteen found), extracts them and measures (d) and (e); a mode switch selects substring or word-start counting, the addendum file given as argument for the latter; two runs give the same lists | `dcdb679f766bdc48cbf58446609e6aabf71cdb40afa0b066a6693aa144244215` |
 | `evidence/r3-1/SHA256SUMS-sources.txt` | SHA-256 of the eleven Project Gutenberg files as fetched from the project's mirror on 19 November 2026 (URL, time, bytes in the lists); the files themselves are not in this repository | `c5220d6d6954e44d9e08a8dea7a88741b4e2fb95e733e9448a47eb3bbd340797` |
 | `evidence/r3-1/SHA256SUMS-extracted.txt` | SHA-256 of the nineteen extracted texts (three items were not found by §2); line numbers in the lists reproduce each from its source | `c8d07fbfc4edaa31a58979c93b1d9bb6f327ea45adb636641b7dc71ecf4621d6` |
+
+`index.html` and `sitemap.xml` are the shell of the Pages site, outside this manifest; they carry no text of the work beyond README.md's.
 
 Reading renditions, typeset from the canonical files; not anchored. The rendition of this manifest,
 `pdf/VERIFICATION.pdf`, is typeset from this file and so cannot list its own hash.
 
 | File | Rendition of | SHA-256 |
 |---|---|---|
-| `pdf/00-read-this-first.pdf` | `llms.txt` | `ed8c3240d24b947791d2bf2edc496f29adb9c289a6864b2bdb9038909e9f67e9` |
+| `pdf/00-read-this-first.pdf` | `llms.txt` | `60795f039f8e1c7422e10863f369ac23a4ffe442f6efc0e5d6c4c7420378f73b` |
 | `pdf/00-the-table.pdf` | `00-the-table.md` | `b895d274a3f9821710d113b92ae401d9df465f574e3dc46959142f2f7c863ccc` |
 | `pdf/the-last-scarce-good-v1.1.pdf` | `the-last-scarce-good-v1.1.md` | `3ffa473e98aaf533f16032135c8231c02064e174e2ac02e3c53256a55226ec37` |
 | `pdf/the-second-nature-v1.1.pdf` | `the-second-nature-v1.1.md` | `27758ce5e86a40af78d33ed24054d7672cdc2c2fb223cb69442ab2566bb4320f` |
@@ -218,9 +221,10 @@ Reading renditions, typeset from the canonical files; not anchored. The renditio
 | `pdf/reading-test-1-v1.0.pdf` | `reading-test-1-v1.0.md` | `9dfbb5729430eb2a299fcb6995514eae36a574baa38b6d0db139d89bbbcdf5ab` |
 | `pdf/reading-test-2-v1.0.pdf` | `reading-test-2-v1.0.md` | `6966416f52ad5472f4e0a0bb2ba5da81c928005d941cd006bc65d1c05d867674` |
 | `pdf/n5-v1.0.pdf` | `n5-v1.0.md` | `1df4a9f07d6ffd23848d040402a46b27adce66b879cd2adb305027900cb64483` |
-| `pdf/sources-and-influences-v1.1.pdf` | `sources-and-influences-v1.1.md` | `38032c963b01d5db11b8e14b178b39802b970008f31a1ae0a39be807105c37b0` |
-| `pdf/README.pdf` | `README.md` | `b3dc4fb64c0c7c5b4eb7ec27495e3c59b9939572a6bdfeabb0b15c37a7610702` |
-| `pdf/ERRATA.pdf` | `ERRATA.md` | `b1743c38e4aa7ab1299fbf0b19a3b16486e0010df6c1f01edef0800a2ed22b06` |
+| `pdf/n5-2-v1.0.pdf` | `n5-2-v1.0.md` | `e45e554e662a94c1c5f2efaab84371741bd202b1ac23501e35153dbce5a45f36` |
+| `pdf/sources-and-influences-v1.1.pdf` | `sources-and-influences-v1.1.md` | `4dc561830bf2043705f99a454d32b3135535ba1276d2543dd38bed772e0eeee6` |
+| `pdf/README.pdf` | `README.md` | `d149eb57470976c37738e281961a318dd788d251339fc72c12cf125fdddd4b98` |
+| `pdf/ERRATA.pdf` | `ERRATA.md` | `3b5d72a6f052eceb4d23192bba20cfcd90bb6816822b15bf89e375ca393d1796` |
 | `pdf/proof-of-execution-v1.0-fc6.pdf` | `proof-of-execution-v1.0-fc6.md` | `5d096a803470e022f95ed7432a613c9704d8cf67ce7aff6e58ef6eadb0061b51` |
 
 ## Proof of execution — the third run and the pre-registration of its second start
@@ -237,11 +241,12 @@ not write it (its appendix lists what each reading found), mined in the first bl
 was sent, and published after the anchor. The payload is `ANCHOR-PREREG`, a space, and the hash — 78 bytes, pushed
 with `OP_PUSHDATA1`, as data longer than 75 bytes requires; a first build of the transaction, with a
 malformed push, was rejected by the node, never broadcast, and rebuilt, so the operator signed twice.
-The chain's last output after `ANCHOR-PREREG` (32,000 sats) is the input of whatever is anchored next.
+`ANCHOR-N5-2` spends the change output of `ANCHOR-PREREG` (32,000 sats); the chain's last output after `ANCHOR-N5-2` (31,400 sats) is the input of whatever is anchored next.
 
 | Anchor | Date | Block (pool) | Txid | File (or subject) | SHA-256 |
 |---|---|---|---|---|---|
 | `ANCHOR-PREREG` | 2026-11-16 | 976136 (F2Pool) | `19d1bfffda0761420bfc276e3aa2843b34634f5d98d9f0b83adfc6560ac82cd4` | `proof-of-execution-v1.0-fc6.md` — *Proof of execution*: the third run, its stop, and the pre-registration of the second start (R3.1) and the dowry experiment (R4); Version 1.0, final candidate 6 | `b72162834dac3008256b411729e35d80a4304dedb7e94431405f0e10b9781ecd` |
+| `ANCHOR-N5-2` | 2026-11-28 | 977935 (F2Pool) | `11ccff9e61f1a38d07392eb411639b52bd7151149b8ec6d417807a2072f15475` | `n5-2-v1.0.md` — N5-2, the second anchor of the fourth point of the line of answers: what the Table did after N5, the channel re-declared with its form, whether the line continued; frozen at block 977934 | `5b3ab20e5003654b96b37c6a73d935635b6e9daed8ee3f15baa7807eb0ad3175` |
 
 Bound by hash inside the paper (Part II, §2.2 and §2.7) and published with it; not anchored separately:
 
@@ -362,12 +367,12 @@ any later disclosure is checkable. The third reading recorded in `llms.txt` was 
 
 ## The two answers after the second run
 
-Placed after `ANCHOR-N2`: `ANCHOR-N3` before the third run's anchors, `ANCHOR-N4` among them,
+Placed after `ANCHOR-N2`: `ANCHOR-N3` after `ANCHOR-H1` and before the run's own anchors, `ANCHOR-N4` among them,
 in the chain between `ANCHOR-W15` and `ANCHOR-W16`. Both are fixed values of this manifest: the
 transaction and block were read from the chain on 27 October 2026, the payload hash is the one
 carried in the OP_RETURN output of each transaction (`ANCHOR-<name>`, a space, 64 hex characters).
 The fourth point of the line, `ANCHOR-N5`, is placed after the anchors of this repository and stands
-in its own table above.
+in its own table above; its second anchor, `ANCHOR-N5-2`, is placed after `ANCHOR-PREREG` and closes the cadence N5 §5 declared.
 
 | Anchor | Date | Block | Txid | File (or subject) | SHA-256 |
 |---|---|---|---|---|---|

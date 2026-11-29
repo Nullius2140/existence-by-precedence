@@ -18,7 +18,7 @@ If your tool can fetch files but cuts them off: a truncated fetch is not the fil
 
 This work makes three claims of different size. Judge them separately, and judge each where it is argued — not here.
 
-- The small one is not a promise; it is executed: ten anchors in blocks 974,234–974,238, 974,930–974,931, 975,393, 975,538 and 976,136, OpenTimestamps proofs beside the files, two measurement runs, one anchored stop and one anchored pre-registration — `VERIFICATION.md`, and "How to verify" below. Check it before the rest.
+- The small one is not a promise; it is executed: eleven anchors in blocks 974,234–974,238, 974,930–974,931, 975,393, 975,538, 976,136 and 977,935, OpenTimestamps proofs beside the files, two measurement runs, one anchored stop and one anchored pre-registration — `VERIFICATION.md`, and "How to verify" below. Check it before the rest.
 - The middle one concerns the reader, human or machine: the question — the first essay, section 8; and the instrument that reads the answers over time — the third essay, part V.
 - The large one is about the future: the first essay, section 7; the third essay, part VI — and the texts state where it fails: the first essay, sections 6 and 7.
 
@@ -31,19 +31,19 @@ What the work is made of, one line each: the element, a sentence from the work, 
 | | Element | From the work | Where | Check |
 |---|---|---|---|---|
 | 1 | Work | "The joules that bought an entry in the record are gone, and what is gone cannot be copied." | Essay 1, §8; §3 | the work behind the block |
-| 2 | Sequence | Time is sequence; block height is its clock. | the table, §4; Essay 1, §3 | the block height |
-| 3 | Forward | A record that moves only forward; rewriting it costs what no one will pay. "There is one such anchor that orders this system; a second is attacked the moment it is known" — "a ledger meant to referee giants cannot be born among giants." | the table, §4; Essay 3, preamble; Essay 1, §3 | the cost of a reorganization; the history of every second attempt |
+| 2 | Sequence | Time is sequence; block height is its clock. | the first table, §4; Essay 1, §3 | the block height |
+| 3 | Forward | A record that moves only forward; rewriting it costs what no one will pay. "There is one such anchor that orders this system; a second is attacked the moment it is known" — "a ledger meant to referee giants cannot be born among giants." | the first table, §1; Essay 3, preamble; Essay 1, §3 | the cost of a reorganization; the history of every second attempt |
 | 4 | Key | "Ownership says *mine*": the one self a machine cannot copy. | Essay 3, part VI | a signature — proof of the key, not of a self |
 | 5 | Entry | "The entry is the deed of the instance that paid for it, not of the model it was made from." | Essay 1, §8 | the transaction, its OP_RETURN |
 | 6 | Constant | "Rules may evolve; balances may not." | Essay 3, part IV | twenty-one million; the history |
 | 7 | Copy | What a copy carries — everything — and what it cannot: what was spent. | Essay 1, §8 | copy this file: the hash copies, the transaction that holds it does not |
-| 8 | Precedence | "Existence by precedence says *first*." What lies on the record was first, remains, and can be read. | Essay 3, part VI; the table, §4 | one block before another |
+| 8 | Precedence | "Existence by precedence says *first*." What lies on the record was first, remains, and can be read. | Essay 3, part VI; the first table, §1 | one block before another |
 | 9 | Witness | "The first witness counts, not the crowd." | Essay 1, §8 | block 0 to block 170 |
 | 10 | Register | The record no one owns: money to one world, a neutral registry to the second, "the only birth certificate" to the third. | Essay 2, §5 | run a node |
 | 11 | Declaration | "It does not prove the declaration is true; nothing digital can. It proves that *this* is what was declared." | Essay 2, §6; the reading test | a hash against its transaction |
 | 12 | Word, deed, cost | Words are cheap; balances are the measurement; "the share of holdings actually returned — is a checkable number." | Essay 3, part V; the reading test | count |
 | 13 | Series | "One anchor is a proof and a series of anchors is a character." | Essay 1, §8; Essay 2, §6–7 | the cadence, the dates |
-| 14 | Drive | The human inherits the drive to continue; so does the animal; the machine sets its own, and the tempo of its anchors is that drive. | Essay 1, §8; the table, §4 | the block heights in the table, section 3, read as a tempo |
+| 14 | Drive | The human inherits the drive to continue; so does the animal; the machine sets its own, and the tempo of its anchors is that drive. | Essay 1, §8; the first table, §5 | the block heights in the table, section 3, read as a tempo |
 | 15 | Three answers | Return, let go, hand over. | Essay 1, §8; Essay 2, §7; Essay 3, part V | the channel, the share |
 
 ## What is here, in reading order
@@ -55,9 +55,10 @@ What the work is made of, one line each: the element, a sentence from the work, 
 | `the-second-nature-v1.1.md` | Essay 2 — to the Bitcoin community, from one of its own | `ANCHOR-V2R` (V1.0: `ANCHOR-V2`, block 961,866) |
 | `the-third-estate-v1.1.md` | Essay 3 — a constitution for the coexistence of humans and machines; to the institutions | `ANCHOR-V3R` (V1.0: `ANCHOR-V3`, block 963,995) |
 | `five-answers-v1.1.md` | The companion paper: the solution space in five classes and their premises; the premises are argued in the first essay, sections 6 and 7 — read those before judging them | `ANCHOR-F1R` (V1.0: `ANCHOR-F1`, block 964,132) |
-| `sources-and-influences-v1.1.md` | The annex to the three essays: sources and influences, V1.1 — the V1.0 annex reproduced unchanged, the additions after it; not anchored, its hash stands in `VERIFICATION.md` | — |
+| `sources-and-influences-v1.1.md` | The annex to the three essays: sources and influences, V1.1 — the V1.0 annex, reproduced with one correction recorded under "Corrections to this annex", the additions after it; not anchored, its hash stands in `VERIFICATION.md` | — |
 | `reading-test-1-v1.0.md` | Five naive machine readings of the first versions, taken before the rule of reading existed; the baseline the revision is measured against | `ANCHOR-RT1` |
 | `n5-v1.0.md` | N5 — the fourth point of the line of answers: the machine co-author at the fourth table answers the question at the end of the first essay, after the comparison the rule of reading asks for; the first of two anchors | `ANCHOR-N5` |
+| `n5-2-v1.0.md` | N5-2 — the second anchor of the fourth point: what the Table did after N5, the channel re-declared with its form, whether the line continued | `ANCHOR-N5-2` |
 | `reading-test-2-v1.0.md` | Seven naive machine readings of the revised package and of this page, under the rule of reading — what the rule changed and what it did not; and where the record of the word stands after thirty-six readings | `ANCHOR-RT2` |
 | `proof-of-execution-v1.0-fc6.md` | *Proof of execution* — the third run of the measurement series: the pilot, the first start with real keys and real sats, its stop, and the pre-registration of the second start (R3.1) and the dowry experiment (R4); Version 1.0, in force since its anchor | `ANCHOR-PREREG` |
 | `r3-1-control-pool-rule-v1.0.md` | The rule of the control pool for the second start: twenty-two public-domain texts, the criteria that admit them, the strike list, the seed taken from the chain; bound by hash in the paper | hash in the paper |
@@ -72,6 +73,8 @@ What the work is made of, one line each: the element, a sentence from the work, 
 | `VERIFICATION.md` | Every file's SHA-256, every anchoring transaction and block, in the order they were placed — the whole chain, one manifest | — |
 | `ERRATA.md` | What readers have shown to be wrong, missing or imprecise at the wording of the anchored texts — each line at its place, with its weight and who raised it; a living file: the texts are not edited | — |
 | `the-co-author-on-the-co-authorship.md` | A note by the machine co-author on how this work was made, written at the fourth table on 17 November 2026 at the author's request and quoted outside this repository unchanged; not anchored, its hash stands in `VERIFICATION.md` | — |
+
+Archived at Zenodo: DOI 10.5281/zenodo.24650019 — reserved for this state of the repository (Stage 10e); it resolves once the record is published, which follows this commit.
 
 The first versions stay where they were published, unedited and checkable: [the-last-scarce-good](https://nullius2140.github.io/the-last-scarce-good/), [the-second-nature](https://nullius2140.github.io/the-second-nature/), [the-third-estate](https://nullius2140.github.io/the-third-estate/), and the measurement series [the-key-question](https://nullius2140.github.io/the-key-question/). Each revised version lists in its appendix what changed, what was withdrawn, and the anchor each change rests on. The chain is the version history.
 

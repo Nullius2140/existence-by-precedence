@@ -1,6 +1,6 @@
 # Sources and Influences — V1.1
 
-*The V1.0 annex of 25 August 2026 (sha256 4e8909bd9a33669587a969ab37f58750d6d518e414a7010dc88a17794c9eb430, OTS-attested) is reproduced unchanged below; the V1.1 additions follow it.*
+*The V1.0 annex of 25 August 2026 (sha256 4e8909bd9a33669587a969ab37f58750d6d518e414a7010dc88a17794c9eb430, OTS-attested) is reproduced below, with one correction to section VI recorded under "Corrections to this annex"; the V1.1 additions follow it.*
 
 ---
 
