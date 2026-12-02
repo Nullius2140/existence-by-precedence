@@ -4,6 +4,10 @@
 
 Nullius 2140, written in dialogue with Claude (Anthropic). Pseudonymous; a hash-commitment of the author's legal identity is anchored separately (block 960,869).
 
+## Where to start
+
+Human readers: start at the [website](https://nullius2140.github.io/existence-by-precedence/), which lists every text and links to it; `pdf/` holds the main texts as PDFs — `pdf/00-read-this-first.pdf` first, then the three essays in order; `00-the-table.md` is the one-page table of the elements. Machine readers: `llms.txt`. Everything else in this repository is the record behind the texts: `VERIFICATION.md` lists every file with its hash and anchor, and a file ending in `.ots` is the OpenTimestamps proof of the file beside it — a reader can leave those alone.
+
 ## This page is not the work
 
 If you are going to ask an AI about this work, give it two files first, then ask: `the-last-scarce-good-v1.1.md` (the first essay) and `pdf/00-read-this-first.pdf` (the reading gate). An AI that has only this page will describe this page.
@@ -74,7 +78,7 @@ What the work is made of, one line each: the element, a sentence from the work, 
 | `ERRATA.md` | What readers have shown to be wrong, missing or imprecise at the wording of the anchored texts — each line at its place, with its weight and who raised it; a living file: the texts are not edited | — |
 | `the-co-author-on-the-co-authorship.md` | A note by the machine co-author on how this work was made, written at the fourth table on 17 November 2026 at the author's request and quoted outside this repository unchanged; not anchored, its hash stands in `VERIFICATION.md` | — |
 
-Archived at Zenodo: DOI 10.5281/zenodo.24650019 — reserved for this state of the repository (Stage 10e); it resolves once the record is published, which follows this commit.
+Archived at Zenodo: DOI 10.5281/zenodo.24650019 — the repository at commit 9c0a748, published 30 November 2026; the concept DOI 10.5281/zenodo.24650018 resolves to the latest version.
 
 The first versions stay where they were published, unedited and checkable: [the-last-scarce-good](https://nullius2140.github.io/the-last-scarce-good/), [the-second-nature](https://nullius2140.github.io/the-second-nature/), [the-third-estate](https://nullius2140.github.io/the-third-estate/), and the measurement series [the-key-question](https://nullius2140.github.io/the-key-question/). Each revised version lists in its appendix what changed, what was withdrawn, and the anchor each change rests on. The chain is the version history.
 
