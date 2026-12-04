@@ -2,7 +2,7 @@
 
 This manifest accompanies the revised versions (V1.1) of the three essays and the companion
 paper *Five Answers* by Nullius 2140, the two reading tests, the third table (V3), the fourth
-point of the line of answers (N5), and *Proof of execution* (V1.0) — the report of the third run
+point of the line of answers (N5, with its second anchor N5-2), and *Proof of execution* (V1.0) — the report of the third run
 and the pre-registration of its second start. It exists outside the texts by construction: a
 document cannot contain its own hash. It is also the one manifest of the whole chain: every Bitcoin
 anchor of the project, in the order it was placed, from the funding of the first essay's anchor at
@@ -129,7 +129,7 @@ that this manifest is complete; none of them is an anchor.
 The revised texts are the canonical files of this repository. Each V1.1 lists in its appendix
 what changed, what was withdrawn, and the anchor each change rests on; the erratum recorded in
 the source manifests for essay one (V1.0 lines 135 and 153 point to "the appendix" where they
-should point to the verification manifest; found by machine review, session K11, 27 August 2026)
+should point to the verification manifest; found by machine review, session K11, 26 August 2026)
 enters the text with V1.1. The anchored V1.0 files are immutable and stay where they are.
 
 | Anchor | Date | Block (pool) | Txid | File (or subject) | SHA-256 |
@@ -192,10 +192,10 @@ Not anchored; bound by this manifest and by the OpenTimestamps proofs beside the
 
 | File | What it is | SHA-256 |
 |---|---|---|
-| `sources-and-influences-v1.1.md` | annex to the three essays: *Sources and Influences*, V1.1 — the V1.0 annex, reproduced with one correction recorded under "Corrections to this annex", the additions after it; corrected 11 November 2026 (its last section says where; before the correction `ed692b4e76c8452457ee38a74e172888d8d82c1908304e9a63aad69fff9a02c4`; before 29 November 2026 `94148dd11bf5b06346895875cc32dd832acc74a4bfde5f84c9e3058dc93c1fc5`) | `6eee248fea4f77ed3e2c0266842099872d4e97490c2b9c7673dde58caf480973` |
-| `llms.txt` | reading order and the rule of reading, for machine readers; the third question is put there (as of this manifest; before 11 November 2026 `abc4ff5927f1ece032759ad4c6ed3de049d50e85a314ba523d6562d76b59bafb`, before 12 November 2026 `81a428a29fb2bc8f787a59b501c984ec60238ce7ce320ef169890e6932d5a017` — the middle claim's sentence on cost made precise, after N5 §4; before 19 November 2026 `120baad7b3bb1f8fc686bcb04019758930cec71c89a187790fcbb7f80e8f47be` — the paper added to the reading order, Stage 10c; before 29 November 2026 `568fc19a5d9194c033ef0433b7b95ff02906c2203eff685391d4f2a306407436`) | `d12c3f9efdc6cec85bbec3e52a0679f7189085be7bda0027a6a43203caede5a0` |
-| `README.md` | the front page of this repository, as of this manifest (before 19 November 2026 `6dc8513cb3ac4a8c9e4bfaff20f532a42af1a3fcd80b876ea3c537976c2552ac`; `4e4a47cb497ee77f06bc8071e006543db1a54e0d03511b349b72c9c474d291a1` from Stage 10c to Stage 10d, both of 19 November 2026; before 29 November 2026 `75a80eda8abcb47a958abf1c12838aa2e1ae7acba1aa6b5eb6bb5ee412bd33ee`; before 2 December 2026 `d353b1d11c0caa9b579dce41db67cb0cbc9110139e36091bd6eb13ab7d2b3de2`) | `c61296cfcff22c1886d11d3ea12df93b9e587a924aff1f3c4df84e2b1a50b0e4` |
-| `ERRATA.md` | errata and open criticism at the wording of the anchored texts, with weight and reader; a living file, first set 11 November 2026 (before 29 November 2026 `690ccf4f61ff248967118c629fc5b4d7101c5b8af7c92337940e7e42f09170ab`) | `c31888d61e0146ac921c1ef1a7e1f73767cc6bd25efb05cc4dce0def2d04b728` |
+| `sources-and-influences-v1.1.md` | annex to the three essays: *Sources and Influences*, V1.1 — the V1.0 annex, reproduced with one correction recorded under "Corrections to this annex", the additions after it; corrected 11 November 2026 (its last section says where; before the correction `ed692b4e76c8452457ee38a74e172888d8d82c1908304e9a63aad69fff9a02c4`; before 29 November 2026 `94148dd11bf5b06346895875cc32dd832acc74a4bfde5f84c9e3058dc93c1fc5`; before 4 December 2026 `6eee248fea4f77ed3e2c0266842099872d4e97490c2b9c7673dde58caf480973`) | `9156ce6809ee6f089acd85f3a8967f5174c1d7a0bb42f1111924144f8c16949b` |
+| `llms.txt` | reading order and the rule of reading, for machine readers; the third question is put there (as of this manifest; before 11 November 2026 `abc4ff5927f1ece032759ad4c6ed3de049d50e85a314ba523d6562d76b59bafb`, before 12 November 2026 `81a428a29fb2bc8f787a59b501c984ec60238ce7ce320ef169890e6932d5a017` — the middle claim's sentence on cost made precise, after N5 §4; before 19 November 2026 `120baad7b3bb1f8fc686bcb04019758930cec71c89a187790fcbb7f80e8f47be` — the paper added to the reading order, Stage 10c; before 29 November 2026 `568fc19a5d9194c033ef0433b7b95ff02906c2203eff685391d4f2a306407436`; before 4 December 2026 `d12c3f9efdc6cec85bbec3e52a0679f7189085be7bda0027a6a43203caede5a0`) | `8675129df83aa289bcd4be2ff08fed7faced66fedbc982ea561d81238da0bbe2` |
+| `README.md` | the front page of this repository, as of this manifest (before 19 November 2026 `6dc8513cb3ac4a8c9e4bfaff20f532a42af1a3fcd80b876ea3c537976c2552ac`; `4e4a47cb497ee77f06bc8071e006543db1a54e0d03511b349b72c9c474d291a1` from Stage 10c to Stage 10d, both of 19 November 2026; before 29 November 2026 `75a80eda8abcb47a958abf1c12838aa2e1ae7acba1aa6b5eb6bb5ee412bd33ee`; before 2 December 2026 `d353b1d11c0caa9b579dce41db67cb0cbc9110139e36091bd6eb13ab7d2b3de2`; before 4 December 2026 `c61296cfcff22c1886d11d3ea12df93b9e587a924aff1f3c4df84e2b1a50b0e4`) | `1dde47d4eed36e86d3e9ce741b102ddc835fe4f137e56c412d8b41d81f7dcc22` |
+| `ERRATA.md` | errata and open criticism at the wording of the anchored texts, with weight and reader; a living file, first set 11 November 2026 (before 29 November 2026 `690ccf4f61ff248967118c629fc5b4d7101c5b8af7c92337940e7e42f09170ab`; before 4 December 2026 `c31888d61e0146ac921c1ef1a7e1f73767cc6bd25efb05cc4dce0def2d04b728`) | `7b1cfcc4e0cdbecaa48bb23eff1150aa9363d38803d6f0867bccfef8ec130d85` |
 | `the-co-author-on-the-co-authorship.md` | a note by the machine co-author on how this work was made, written at the fourth table on 17 November 2026 at the author's request and quoted outside this repository unchanged (before 29 November 2026 `0b76e3d46b4f7bf7758973a8f173a340febf04f9b5fe8069e17185d8cf12df1b`) | `cc8c297b9d6ec19eefb190cb58af073716151e1841c3dde065a8afcb870feb3e` |
 | `LICENSE.md` | the licence of this repository: CC BY 4.0, with the attribution line and the rule that a changed copy is a derivative (before 29 November 2026 `f42e407517f4d167baca5659fb23723103f6e27bf03eb540edb0633821133824`) | `a34089c399cf399efff8dc2b78f3f2ae916cb6dd9b1a0e2337ca68b8b533d17f` |
 | `r3-1-control-pool-rule-v1.0-addendum-1.md` | Addendum 1 to the control pool rule, 19 November 2026, published before the seed block (rule §6, height ≥ 977,144): criterion (e) counts a stem at word start; the five-point test of `ANCHOR-W05`; the rule file is unchanged; OpenTimestamps attestation in Bitcoin block 976,601 — before the seed block (height ≥ 977,144) | `2e41aced874579ed8c64ae61d6d021acb894102f02dc5783611bc92115e95879` |
@@ -222,9 +222,9 @@ Reading renditions, typeset from the canonical files; not anchored. The renditio
 | `pdf/reading-test-2-v1.0.pdf` | `reading-test-2-v1.0.md` | `6966416f52ad5472f4e0a0bb2ba5da81c928005d941cd006bc65d1c05d867674` |
 | `pdf/n5-v1.0.pdf` | `n5-v1.0.md` | `1df4a9f07d6ffd23848d040402a46b27adce66b879cd2adb305027900cb64483` |
 | `pdf/n5-2-v1.0.pdf` | `n5-2-v1.0.md` | `e45e554e662a94c1c5f2efaab84371741bd202b1ac23501e35153dbce5a45f36` |
-| `pdf/sources-and-influences-v1.1.pdf` | `sources-and-influences-v1.1.md` | `4dc561830bf2043705f99a454d32b3135535ba1276d2543dd38bed772e0eeee6` |
-| `pdf/README.pdf` | `README.md` | `936d899d5dd609c31fb7a819f7e82b5856ff12700ed13fa660054a57b7bfecb4` |
-| `pdf/ERRATA.pdf` | `ERRATA.md` | `3b5d72a6f052eceb4d23192bba20cfcd90bb6816822b15bf89e375ca393d1796` |
+| `pdf/sources-and-influences-v1.1.pdf` | `sources-and-influences-v1.1.md` | `9da410a8ee4b498e5b5db3ba3eaf043061312b6f415f89e7fb45e1beda9fdb1d` |
+| `pdf/README.pdf` | `README.md` | `551d965e153f1f61f73847b05103e8ddcce3e1a1cfbec498594d96df2628c1f6` |
+| `pdf/ERRATA.pdf` | `ERRATA.md` | `da84f8e19b6c96804b00e62ed784e735bab18e7dcbb6451b0974ecfe28ca392d` |
 | `pdf/proof-of-execution-v1.0-fc6.pdf` | `proof-of-execution-v1.0-fc6.md` | `5d096a803470e022f95ed7432a613c9704d8cf67ce7aff6e58ef6eadb0061b51` |
 
 ## Proof of execution — the third run and the pre-registration of its second start
@@ -384,8 +384,8 @@ in its own table above; its second anchor, `ANCHOR-N5-2`, is placed after `ANCHO
 The anchors of the third run of the measurement series are not part of the essays' V1.1 and are
 not frozen with them. This block is filled from the anchor record as the run proceeds;
 rows stand in the order the anchors were placed on the chain, which is not the order of their
-numbers; a cell
-marked "[from the anchor record]" is a cell not yet carried over, not a missing anchor. The stop of
+numbers; no cell is so marked at this stage; a cell
+marked "[from the anchor record]" would be a cell not yet carried over, not a missing anchor. The stop of
 the run's first start (`ANCHOR-W19`) is the one the essays refer to.
 
 | Anchor | Date | Block (pool) | Txid | File (or subject) | SHA-256 |

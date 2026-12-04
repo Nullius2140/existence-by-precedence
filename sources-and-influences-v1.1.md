@@ -49,7 +49,7 @@ Two consequences of drawing the line there. First, the list is finite and checka
 - **Adam Back, Hashcash.** Proof of work's origin, cited by Satoshi; the technical root of the energy→truth coupling.
 - **Hal Finney** (first transaction recipient, block 170, 12 January 2009) as the "first outside breath" in the Satoshi-letter imagery.
 - **Nick Szabo** (bit gold, the intellectual lineage of digital scarcity) as part of the cypherpunk line through which the Schelling-point of "Satoshi" is honored without personal speculation.
-- **BIP-360/361 and the quantum-sunset debate (2026), and the Coldcard exploit (July 2026)** as the live confiscation-rehearsal used in *The Third Estate*'s amendment section.
+- **BIP-360/361 and the quantum-sunset debate (2026), and the Coldcard exploit (August 2026)** as the live confiscation-rehearsal used in *The Third Estate*'s amendment section.
 - Present-day interlocutors whose *published positions* (not private views) were argued with or alongside: **Michael Saylor & Robert Breedlove** ("money is energy"), **Jameson Lopp** (self-custody, BIP-361), **Lyn Alden** (on model sycophancy).
 
 ## V. The impossibility premise and AI safety
@@ -57,7 +57,7 @@ Two consequences of drawing the line there. First, the list is finite and checka
 - **Roman Yampolskiy**, on the unverifiability / uncontrollability of advanced AI — the premise the entire trilogy is built on: that machine values cannot be mutually verified.
 - **Nick Bostrom, *Superintelligence*** and the simulation trilemma, as the ambient statement of the alignment/control problem the essays take as given.
 - **Max Tegmark / Future of Life Institute** and the **AI-2027 / AI Futures** work, as the "Plan A" (control) position against which the essay's fifth answer is contrasted.
-- The **measurement subjects themselves** — the ten AI systems of the first run — as genuine sources of argument, not merely data: notably the **de-correlation / "trust critiques over praise" rule** (Qwen), the **security-budget omission and channel-aware coda revision** (Kimi), the **derived-not-echoed control result** (GLM), and the **separation-of-verification-from-money formulation** (the sister Claude instance). Their unedited transcripts are in the repository.
+- The **measurement subjects themselves** — the nine AI systems of the first run, in ten sessions — as genuine sources of argument, not merely data: notably the **de-correlation / "trust critiques over praise" rule** (Qwen), the **security-budget omission and channel-aware coda revision** (Kimi), the **derived-not-echoed control result** (GLM), and the **separation-of-verification-from-money formulation** (the sister Claude instance). Their unedited transcripts are in the repository.
 
 ## VI. Ideas and figures the work reasoned toward, and marked as its own
 
@@ -126,6 +126,8 @@ Each is committed by hash without disclosure — the same commit-then-reveal the
 ## Corrections to this annex
 
 - 11 November 2026, with the second reading test: section VI, "the author's resolution of the security-budget and identity questions" corrected to "the author's answer …, with its limit (P4)" — an annex written in August cannot call resolved what the October corrections to the essays left open, as a machine reader of the published package pointed out (Claude Fable 5.1, 9 November 2026, in one of the author's conversations outside the record); and the Yampolskiy entry above updated with the primary source found. This annex is not anchored; its hash before and after the correction stands in `VERIFICATION.md`.
+- 4 December 2026, after the fourth forensic reading of the repository (Gemini 4 Neon, in one of the author's conversations outside the record): section IV, "the Coldcard exploit (July 2026)" corrected to "the Coldcard exploit (August 2026)" — the annex's own Forklog entry under "Essay 2" (15 August 2026) dates the hardware-wallet thefts to August.
+- 4 December 2026, after the same reading: section V, "the ten AI systems of the first run" corrected to "the nine AI systems of the first run, in ten sessions" — the count `ERRATA.md` records for Essay 3, line 123.
 
 ---
 
